@@ -5,7 +5,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "bot:start": "node bot/index.js",
+    "bot:register": "node bot/deploy-commands.js"
   },
   "dependencies": {
     "@headlessui/react": "^1.5.0",
@@ -15,7 +17,9 @@
     "react": "17.0.2",
     "react-dom": "17.0.2",
     "swr": "^1.2.1",
-    "node-fetch": "^2.6.1"
+    "node-fetch": "^2.6.1",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.2",
